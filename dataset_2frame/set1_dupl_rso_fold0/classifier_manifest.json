@@ -1,0 +1,65 @@
+{
+  "seed": 5424,
+  "source_dataset": "prepared\\set1_fold0",
+  "mode": "2frame",
+  "target_class": "rso",
+  "pair_channels": {
+    "R": "first_frame",
+    "G": "second_frame",
+    "B": "second_frame"
+  },
+  "third_channel": "dupl",
+  "third_channel_gain": 1,
+  "star_label_method": "Corr field_x/field_y centroid with clipped 15x15-pixel YOLO box",
+  "star_match_weight_policy": "All Corr rows retained; original match_weight preserved in COCO attributes",
+  "missing_corr_policy": "Exclude images without Corr for star-containing targets; include all images for RSO-only targets",
+  "missing_rso_label_policy": "Treat missing RSO YOLO file as no RSO boxes",
+  "annotation_coverage": {
+    "train": {
+      "images_without_corr": 115,
+      "corr_files_without_image": 1,
+      "corr_rows_without_image": 25,
+      "corr_images_without_rso_label": 46,
+      "images_without_rso_label": 56
+    },
+    "val": {
+      "images_without_corr": 32,
+      "corr_files_without_image": 0,
+      "corr_rows_without_image": 0,
+      "corr_images_without_rso_label": 0,
+      "images_without_rso_label": 0
+    },
+    "test": {
+      "images_without_corr": 4,
+      "corr_files_without_image": 0,
+      "corr_rows_without_image": 0,
+      "corr_images_without_rso_label": 5,
+      "images_without_rso_label": 5
+    }
+  },
+  "counts": {
+    "train": {
+      "frames": 646,
+      "pairs": 633,
+      "annotations": 1598,
+      "stars": 0,
+      "rsos": 1598
+    },
+    "val": {
+      "frames": 63,
+      "pairs": 61,
+      "annotations": 97,
+      "stars": 0,
+      "rsos": 97
+    },
+    "test": {
+      "frames": 169,
+      "pairs": 166,
+      "annotations": 458,
+      "stars": 0,
+      "rsos": 458
+    }
+  },
+  "pair_sampling": "sliding consecutive one-second frames within each session and split",
+  "pair_target_frame": "second"
+}
