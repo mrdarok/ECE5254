@@ -1,3 +1,12 @@
 # Ignore unzipped dataset
 /DUST
 /DUST code
+
+# Ignore virtual environment
+.venv/
+__pycache__/
+
+# Ignore outputs
+prepared/
+dataset_2frame/
+YOLOX_outputs/
